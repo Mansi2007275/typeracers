@@ -2,7 +2,7 @@
   "name": "typeracer-evm-contract",
   "private": true,
   "scripts": {
-    "build": "hardhat compile",
+    "build": "node init && hardhat compile",
     "test": "hardhat test",
     "deploy:somnia": "hardhat run scripts/deploy.ts --network somnia"
   },
